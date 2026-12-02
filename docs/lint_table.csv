@@ -1,0 +1,10 @@
+input,value,instrument,price_units,atr_multiple,spread_multiple,flag
+InpMomPoints,40.0,gold (2-digit),0.4,0.333,2.667,tiny vs volatility: a threshold this small will almost always trigger
+InpMomPoints,40.0,US tech index (2-digit),0.4,0.033,0.4,tiny vs volatility: a threshold this small will almost always trigger
+InpMomPoints,40.0,USDJPY (3-digit),0.04,0.8,5.0,ok
+InpMaxSpread,50.0,gold (2-digit),0.5,0.417,3.333,ok
+InpMaxSpread,50.0,US tech index (2-digit),0.5,0.042,0.5,BLOCKS ALL: cap is below the normal spread
+InpMaxSpread,50.0,USDJPY (3-digit),0.05,1.0,6.25,ok
+InpDeviation,50.0,gold (2-digit),0.5,0.417,3.333,ok
+InpDeviation,50.0,US tech index (2-digit),0.5,0.042,0.5,below the normal spread: frequent requotes / rejections
+InpDeviation,50.0,USDJPY (3-digit),0.05,1.0,6.25,ok
